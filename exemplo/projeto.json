@@ -1,0 +1,20 @@
+{
+  "audience": "teens",
+  "minutes": 90,
+  "group_size": 24,
+  "materials": [
+    "cardboard",
+    "paper",
+    "glue",
+    "scissors",
+    "paint",
+    "fabric",
+    "string",
+    "magnifier"
+  ],
+  "themes": [
+    "photography",
+    "craft",
+    "sea"
+  ]
+}
